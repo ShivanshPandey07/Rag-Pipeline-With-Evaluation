@@ -1,0 +1,73 @@
+{
+  "run_id": "20260427_104114",
+  "timestamp": "2026-04-27T10:42:15.749456",
+  "n_questions": 5,
+  "metrics": {
+    "avg_faithfulness": 0.66,
+    "avg_answer_relevance": 0.52,
+    "avg_latency_ms": 6411.46,
+    "avg_tokens_per_query": 646.2
+  },
+  "results": [
+    {
+      "question": "What is retrieval-augmented generation?",
+      "ground_truth": "a technique that enables large language models to retrieve and incorporate new information from external data sources.",
+      "answer": "According to the provided context, [1], retrieval-augmented generation (RAG) is a technique that enables large language models (LLMs) to retrieve and incorporate new information from external data sources. In other words, RAG allows LLMs to access and utilize additional data beyond their original training set, thereby enhancing their knowledge base through \"augmentation\" [3].",
+      "faithfulness": 0.8,
+      "faithfulness_reason": "The answer accurately defines retrieval-augmented generation and its application in manufacturing environments, but lacks specific details about the process and mechanism used by RAG to enhance LLMs.",
+      "answer_relevance": 0.8,
+      "answer_relevance_reason": "The answer directly defines retrieval-augmented generation and its purpose, making it highly relevant to the question.",
+      "latency_ms": 10213.81,
+      "tokens_used": 685,
+      "sources_used": 4
+    },
+    {
+      "question": "What type of data can RAG be used on?",
+      "ground_truth": "unstructured, semi-structured, or structured data",
+      "answer": "According to the provided context, [1], Retrieval-augmented generation (RAG) can be used on unstructured, semi-structured, or structured data, including knowledge graphs.",
+      "faithfulness": 0.8,
+      "faithfulness_reason": "The answer contains claims that are supported by the context, specifically mentioning unstructured, semi-structured, and structured data types. However, it also mentions knowledge graphs, which is not explicitly mentioned in the provided context.",
+      "answer_relevance": 0.8,
+      "answer_relevance_reason": "The answer directly addresses the question about the type of data RAG can be used on, providing a clear and concise range of data types (unstructured, semi-structured, structured, including knowledge graphs).",
+      "latency_ms": 5625.77,
+      "tokens_used": 634,
+      "sources_used": 4
+    },
+    {
+      "question": "Can a smaller network get comparable perplexity to larger counterparts?",
+      "ground_truth": "Yes",
+      "answer": "Yes, according to [1], by redesigning the language model with the retriever in mind, a 25-time smaller network can get comparable perplexity as its much larger counterparts.",
+      "faithfulness": 0.9,
+      "faithfulness_reason": "The answer directly quotes the context and uses a specific number (25-time smaller network) that is mentioned in the context, indicating high faithfulness.",
+      "answer_relevance": 0.8,
+      "answer_relevance_reason": "The answer directly addresses the question and provides a specific example of how smaller networks can achieve comparable perplexity to larger counterparts.",
+      "latency_ms": 5859.76,
+      "tokens_used": 656,
+      "sources_used": 4
+    },
+    {
+      "question": "What is the potential outcome if a model combines details from multiple sources?",
+      "ground_truth": "The worst case outcome is that it may produce responses with outdated and updated information in a misleading manner.",
+      "answer": "According to [1], the worst case outcome of combining details from multiple sources is that the model may produce responses that merge outdated and updated information in a misleading manner.",
+      "faithfulness": 0.8,
+      "faithfulness_reason": "The answer contains a specific claim about the worst-case outcome of combining details from multiple sources, which is supported by the context. However, it also includes some general statements and phrases that are not directly supported by the provided text, such as 'misleading manner', 'errors in interpretation', and 'generate misinformation'. The answer could be more faithful if it only referenced specific information from the context.",
+      "answer_relevance": 0.2,
+      "answer_relevance_reason": "The answer partially addresses the question but introduces additional information (the reference [1]) and does not directly state the potential outcome of combining details from multiple sources.",
+      "latency_ms": 4203.0,
+      "tokens_used": 535,
+      "sources_used": 4
+    },
+    {
+      "question": "What is the main topic of the article 'SEO vs. AI search: 101 questions that keep me up at night'?",
+      "ground_truth": "Search Engine Optimization",
+      "answer": "I don't have enough information in the provided documents to answer this question. The context only mentions the title of the article \"SEO vs. AI search: 101 questions that keep me up at night\" and its source, but it does not provide any details about the main topic or content of the article.",
+      "faithfulness": 0.0,
+      "faithfulness_reason": "The answer does not contain any claims supported by the context, and instead expresses a lack of information about the article's main topic.",
+      "answer_relevance": 0.0,
+      "answer_relevance_reason": "The answer does not directly address the question and provides no relevant information about the article's topic.",
+      "latency_ms": 6154.95,
+      "tokens_used": 721,
+      "sources_used": 4
+    }
+  ]
+}
