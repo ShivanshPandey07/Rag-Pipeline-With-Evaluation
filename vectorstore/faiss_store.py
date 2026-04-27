@@ -2,7 +2,7 @@ import faiss
 import numpy as np
 import json
 import os
-from typing import List, Dict, Any, Tuple
+from typing import List, Dict, Any
 from config.settings import settings
 
 
@@ -92,10 +92,10 @@ class FAISSStore:
 _store = None
 
 
-def get_store() -> FAISSStore:
+def get_store(fresh: bool = False) -> FAISSStore:
     """Global singleton store — load once, reuse everywhere."""
     global _store
-    if _store is None:
+    if _store is None or fresh:
         _store = FAISSStore()
         _store.load()
     return _store
